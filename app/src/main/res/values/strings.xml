@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Мои уроки</string>
+    <string name="widget_name">Мои уроки</string>
+    <string name="widget_desc">Текущий урок, время до звонка и кабинет</string>
+    <string name="widget2_name">Мои уроки · урок и дальше</string>
+    <string name="widget2_desc">Таймер до конца урока, кабинет и три следующих урока</string>
+</resources>

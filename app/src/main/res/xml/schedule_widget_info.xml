@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Виджет 2. Размер меняется от 2x2 до 3x4 (по вертикали x по горизонтали).
+  Клетка n по формуле лаунчера = 70*n - 30 dp: 2 клетки = 110dp, 3 = 180dp, 4 = 250dp.
+  maxResize* работают на Android 12+; на более старых лаунчер сам не ограничит,
+  но виджет всё равно подстроится под любой размер.
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget2_desc"
+    android:initialLayout="@layout/widget_schedule_wide"
+    android:maxResizeHeight="180dp"
+    android:maxResizeWidth="250dp"
+    android:minHeight="110dp"
+    android:minResizeHeight="110dp"
+    android:minResizeWidth="110dp"
+    android:minWidth="250dp"
+    android:previewLayout="@layout/widget_schedule_wide"
+    android:resizeMode="horizontal|vertical"
+    android:targetCellHeight="2"
+    android:targetCellWidth="4"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen" />
